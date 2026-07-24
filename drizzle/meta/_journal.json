@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "sqlite",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "6",
+      "when": 1784850837579,
+      "tag": "0000_empty_firelord",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "6",
+      "when": 1784852776499,
+      "tag": "0001_colossal_christian_walker",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "6",
+      "when": 1784858149361,
+      "tag": "0002_eager_wolfsbane",
+      "breakpoints": true
+    }
+  ]
+}
