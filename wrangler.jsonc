@@ -1,0 +1,25 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "precificacao-anderson",
+	"compatibility_date": "2026-07-24",
+	"compatibility_flags": [
+		"nodejs_compat"
+	],
+	"main": "./worker/index.ts",
+	"assets": {
+		"directory": "dist/client",
+		"not_found_handling": "none",
+		"binding": "ASSETS"
+	},
+	"images": {
+		"binding": "IMAGES"
+	},
+	"d1_databases": [
+		{
+			"binding": "DB",	
+			"database_name": "precificacao-anderson-db",
+			"database_id": "8393ae0d-db5b-438c-8ca4-93a6fe59d526",
+			"remote": true
+		}
+	]
+}
